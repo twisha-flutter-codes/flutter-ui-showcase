@@ -56,16 +56,16 @@ Flutter UI Showcase is a learning-focused mobile application that brings togethe
   <img src="./screenshots/profile.jpeg" width="280">
 </p>
 
-<h3>📱 Feedback Screen</h3>
-
-<p align="center">
-  <img src="./screenshots/feedback.jpeg" width="280">
-</p>
-
 <h3>📱 Dark Theme</h3>
 
 <p align="center">
   <img src="./screenshots/dark-theme.jpeg" width="280">
+</p>
+
+<h3>📱 Feedback Screen</h3>
+
+<p align="center">
+  <img src="./screenshots/feedback.jpeg" width="280">
 </p>
 
 ## Project Structure
