@@ -32,12 +32,40 @@ Flutter UI Showcase is a learning-focused mobile application that brings togethe
   <img src="./screenshots/home-mobile.jpeg" width="280">
 </p>
 
-### 💻 Desktop View
-
 <h3>💻 Desktop View</h3>
 
 <p align="center">
   <img src="./screenshots/home-laptop.png" width="500">
+</p>
+
+<h3>📱 DSA Screen</h3>
+
+<p align="center">
+  <img src="./screenshots/dsa.jpeg" width="280">
+</p>
+
+<h3>📱 Flutter Screen</h3>
+
+<p align="center">
+  <img src="./screenshots/flutter.jpeg" width="280">
+</p>
+
+<h3>📱 Profile Screen</h3>
+
+<p align="center">
+  <img src="./screenshots/profile.jpeg" width="280">
+</p>
+
+<h3>📱 Feedback Screen</h3>
+
+<p align="center">
+  <img src="./screenshots/feedback.jpeg" width="280">
+</p>
+
+<h3>📱 Dark Theme</h3>
+
+<p align="center">
+  <img src="./screenshots/dak-theme.jpeg" width="280">
 </p>
 
 ## Project Structure
