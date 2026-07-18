@@ -29,7 +29,7 @@ Flutter UI Showcase is a learning-focused mobile application that brings togethe
 <h3>📱 Mobile View</h3>
 
 <p align="center">
-  <img src="./screenshots/home-mobile.jpeg" width="300">
+  <img src="./screenshots/home-mobile.jpeg" width="250">
 </p>
 
 ### 💻 Desktop View
