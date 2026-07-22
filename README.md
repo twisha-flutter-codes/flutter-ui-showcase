@@ -85,7 +85,7 @@ lib/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/twisha-flutter-codes/flutter-ui-showcase.git
+   git clone https://github.com/tanisha-flutter-codes/flutter-ui-showcase.git
    ```
 
 2. Open the project folder:
